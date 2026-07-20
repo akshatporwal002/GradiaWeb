@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "session": {
+    "userId": "student-amelia",
+    "role": "student",
+    "signedIn": true
+  },
+  "masterySkills": [
+    {
+      "name": "Functions & graphs",
+      "independent": 78,
+      "guided": 91,
+      "trend": "+4"
+    },
+    {
+      "name": "Differentiation",
+      "independent": 62,
+      "guided": 84,
+      "trend": "improving"
+    },
+    {
+      "name": "Integration",
+      "independent": 12,
+      "guided": 28,
+      "trend": "+2"
+    },
+    {
+      "name": "Probability",
+      "independent": 0,
+      "guided": 0,
+      "trend": "—"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "assignment-1784519708256",
+      "title": "Shared tangent studio",
+      "group": "Methods Tuesday",
+      "due": "31 Jul",
+      "recipients": 5,
+      "completion": 0,
+      "eventId": "cross-role-1784519708247",
+      "tutor": "tutor-sarah",
+      "status": "upcoming",
+      "progress": 0
+    },
+    {
+      "id": "assignment-1",
+      "title": "Tangents and normals",
+      "tutor": "Ms Patel",
+      "due": "22 Jul",
+      "progress": 72,
+      "status": "active",
+      "items": 6
+    },
+    {
+      "id": "assignment-2",
+      "title": "Derivative rules review",
+      "tutor": "Ms Patel",
+      "due": "27 Jul",
+      "progress": 0,
+      "status": "upcoming",
+      "items": 8
+    },
+    {
+      "id": "assignment-3",
+      "title": "Function transformations",
+      "tutor": "Ms Patel",
+      "due": "15 Jul",
+      "progress": 100,
+      "status": "complete",
+      "items": 5
+    }
+  ],
+  "tutorAssignments": [
+    {
+      "id": "ta-1",
+      "title": "Tangents and normals",
+      "group": "Methods Tuesday",
+      "due": "22 Jul",
+      "completion": 62,
+      "recipients": 5
+    },
+    {
+      "id": "ta-2",
+      "title": "Functions diagnostic",
+      "group": "Methods Tuesday",
+      "due": "15 Jul",
+      "completion": 100,
+      "recipients": 5
+    }
+  ],
+  "practiceAttempts": [
+    {
+      "id": "attempt-1784519067267",
+      "attemptKey": "smoke-idempotency-key",
+      "questionId": "smoke-q",
+      "skill": "Differentiation",
+      "correct": true,
+      "hinted": false,
+      "answer": "2",
+      "createdAt": "2026-07-20T03:44:27.267Z"
+    }
+  ],
+  "lessonProgress": {
+    "tangents": {
+      "stage": 1,
+      "completed": false
+    }
+  },
+  "reviewQueue": [
+    {
+      "id": "review-104",
+      "kind": "Lesson",
+      "title": "Stationary points and sign charts",
+      "author": "M. Nguyen",
+      "status": "educator-review",
+      "updated": "18 Jul"
+    },
+    {
+      "id": "review-105",
+      "kind": "Question set",
+      "title": "Chain rule · Hard variants",
+      "author": "A. Brooks",
+      "status": "math-review",
+      "updated": "19 Jul"
+    },
+    {
+      "id": "review-106",
+      "kind": "Interactive",
+      "title": "Normal distribution explorer",
+      "author": "J. Roy",
+      "status": "accessibility",
+      "updated": "19 Jul"
+    }
+  ],
+  "questionBank": [
+    {
+      "id": "q-201",
+      "code": "DIF-TAN-014",
+      "title": "Tangent to a cubic at x = 1",
+      "skill": "Tangents",
+      "difficulty": "Medium",
+      "status": "published",
+      "variants": 4
+    },
+    {
+      "id": "q-202",
+      "code": "DIF-OPT-008",
+      "title": "Open-top box optimisation",
+      "skill": "Optimisation",
+      "difficulty": "Hard",
+      "status": "review",
+      "variants": 3
+    },
+    {
+      "id": "q-203",
+      "code": "FUN-COM-019",
+      "title": "Composite domain reasoning",
+      "skill": "Composite functions",
+      "difficulty": "Very Hard",
+      "status": "draft",
+      "variants": 2
+    },
+    {
+      "id": "q-204",
+      "code": "PRO-NOR-003",
+      "title": "Interpreting normal parameters",
+      "skill": "Normal distributions",
+      "difficulty": "Easy",
+      "status": "published",
+      "variants": 5
+    }
+  ],
+  "questionDrafts": {},
+  "preferences": {
+    "digest": false,
+    "reducedMotion": false,
+    "tutorSharing": true
+  },
+  "groups": [
+    {
+      "id": "methods-tuesday",
+      "code": "AU-4827",
+      "name": "Methods Tuesday",
+      "course": "VCE Mathematical Methods 3 & 4",
+      "tutor": "tutor-sarah"
+    }
+  ]
+}

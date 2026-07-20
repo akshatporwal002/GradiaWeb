@@ -1,0 +1,19 @@
+/* Compact subject library: small exhibits rather than a stacked card wall. */
+.simple-page .subjects{padding:118px 0;background:var(--marble)}
+.simple-page .subject-stack{width:min(1000px,calc(100% - 64px));margin:58px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.simple-page .subject-card{position:relative!important;top:auto!important;height:252px;margin:0;display:grid;grid-template-columns:62% 38%;border-radius:16px;box-shadow:0 16px 36px rgba(50,40,25,.09)}
+.simple-page .subject-copy{padding:25px}
+.simple-page .subject-copy>p{font-size:8px;letter-spacing:.16em;margin:0}
+.simple-page .subject-copy>svg{width:19px;height:19px;margin:18px 0 0}
+.simple-page .subject-copy h3{font-size:clamp(29px,3vw,40px);line-height:1;margin:12px 0 8px}
+.simple-page .subject-copy>span{font-size:13px;line-height:1.38;max-width:230px}
+.simple-page .subject-copy a{margin-top:auto;font-size:9px;padding-bottom:5px;gap:10px}
+.simple-page .subject-copy a svg{width:12px}
+.simple-page .subject-art:after{inset:15px}
+.simple-page .equation span{font-size:112px;left:11%;top:19%}
+.simple-page .equation i{font-size:25px;left:48%;top:52%}
+.simple-page .equation b{font-size:65px;right:5%;top:11%}
+.simple-page .orbit b,.simple-page .molecule b{width:22px;height:22px}
+.simple-page .molecule i{width:42px;height:42px}
+.simple-page .molecule i:nth-child(1){--x:-56px;--y:-43px}.simple-page .molecule i:nth-child(2){--x:28px;--y:-48px}.simple-page .molecule i:nth-child(3){--x:-50px;--y:42px}.simple-page .molecule i:nth-child(4){--x:36px;--y:38px}
+@media(max-width:800px){.simple-page .subjects{padding:84px 0}.simple-page .subject-stack{width:calc(100% - 40px);grid-template-columns:1fr;gap:12px;margin-top:40px}.simple-page .subject-card{height:205px;grid-template-columns:65% 35%}.simple-page .subject-copy{padding:20px}.simple-page .subject-copy>svg{display:block;margin:12px 0 0}.simple-page .subject-copy h3{font-size:31px;margin:8px 0}.simple-page .subject-copy>span{font-size:12px}.simple-page .subject-art:after{inset:10px}.simple-page .equation span{font-size:92px}}

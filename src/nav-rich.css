@@ -1,0 +1,36 @@
+/* Purposeful landing navigation panels. */
+.nav-panel.nav-panel-rich{width:650px;grid-template-columns:230px minmax(0,1fr);gap:12px;padding:12px}
+.nav-panel.nav-panel-rich>a.nav-feature-rich{min-height:252px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;border-radius:12px;background:linear-gradient(150deg,#28453b,#1d342b);color:#f8f6f2}
+.nav-panel.nav-panel-rich>a.nav-feature-rich:hover{background:linear-gradient(150deg,#345b4d,#244438)}
+.nav-feature-rich .nav-eyebrow{font-size:8px;letter-spacing:.18em;color:#dfc77e;margin-bottom:auto}
+.nav-feature-rich strong{font:500 27px/1.02 var(--serif);letter-spacing:-.035em;margin:0 0 9px}
+.nav-feature-rich>span:not(.nav-eyebrow){font-size:11px;line-height:1.5;color:#d6ddd8}
+.nav-feature-rich i{margin-top:18px;display:flex;align-items:center;gap:8px;font-style:normal;font-size:9px;font-weight:600;color:#f2d682}
+.nav-feature-rich i svg{width:13px}
+.nav-panel-rich .discover-feature{background:linear-gradient(150deg,#a87e41,#74542e)}
+.nav-panel-rich .discover-feature:hover{background:linear-gradient(150deg,#b78d4b,#806037)}
+.nav-link-list{display:grid;align-content:center;gap:3px}
+.nav-panel .nav-link-list>a{display:grid;grid-template-columns:32px minmax(0,1fr) 14px;align-items:center;gap:10px;padding:12px;border-radius:10px;color:#292722;background:transparent}
+.nav-panel .nav-link-list>a:hover{background:#f0ece3}
+.nav-link-list .nav-link-icon{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:#efebe3;color:#28453b}
+.nav-link-list .nav-link-icon svg{width:14px}
+.nav-link-list strong{font:500 15px/1.1 var(--serif);margin:0 0 3px}
+.nav-link-list span:not(.nav-link-icon){font-size:9px;line-height:1.35}
+.nav-link-list>a>svg{width:13px;color:#788078}
+
+/* Keep the Radix viewport above the isolated hero stacking context. */
+.new-nav,.new-nav-desktop,.radix-navigation{overflow:visible}
+.new-nav-desktop{z-index:120}
+.radix-navigation-viewport-wrap{z-index:200;pointer-events:auto}
+.radix-navigation-viewport{z-index:200}
+.radix-navigation-viewport[data-state=open]{width:650px!important;height:276px!important}
+
+/* Local menu layer: avoids the hero's isolated stacking context. */
+.landing-nav-menu{display:flex;align-items:center;gap:2px}
+.landing-nav-menu button,.landing-nav-menu>a{height:36px;padding:0 13px;border:0;border-radius:9px;background:transparent;color:#252620;display:inline-flex;align-items:center;gap:5px;font:500 11px var(--sans);text-decoration:none;cursor:pointer;transition:background .2s}
+.landing-nav-menu button:hover,.landing-nav-menu button.active,.landing-nav-menu>a:hover{background:rgba(40,69,59,.09)}
+.landing-nav-menu button svg{width:13px;transform:rotate(90deg);transition:transform .2s}
+.landing-nav-menu button.active svg{transform:rotate(-90deg)}
+.landing-dropdown{position:absolute;z-index:500;top:46px;left:50%;translate:-50% 0;width:650px;padding-top:12px;filter:drop-shadow(0 20px 40px rgba(52,43,29,.14));animation:landingMenuIn .2s ease-out}
+.landing-dropdown .nav-panel-rich{margin:0;background:#fbfaf7;border:1px solid rgba(58,47,39,.15);border-radius:16px;box-shadow:none}
+@keyframes landingMenuIn{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}

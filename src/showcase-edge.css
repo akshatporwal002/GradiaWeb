@@ -1,0 +1,3 @@
+/* Carry depth only at the lower showcase edge—never as a page-wide seam. */
+.simple-page .showcase-sticky{z-index:1;justify-content:flex-start;overflow:visible;box-shadow:none}
+.simple-page .showcase-sticky:after{content:"";position:absolute;z-index:4;left:0;right:0;bottom:-88px;height:88px;pointer-events:none;background:linear-gradient(to bottom,rgba(43,40,33,.14),transparent)}

@@ -1,0 +1,6 @@
+/* The primary landing navigation is always a single, visible overlay layer. */
+.new-nav-wrap{position:fixed!important;z-index:9999!important;inset:0 0 auto!important;height:94px!important;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none}
+.new-nav{position:relative;z-index:1;background:transparent!important}
+.new-nav-desktop{z-index:10000!important}
+.landing-dropdown{z-index:10001!important}
+@media(max-width:800px){.new-nav-wrap{height:76px!important;background:transparent}}

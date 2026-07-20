@@ -1,0 +1,17 @@
+/* The lesson graph belongs to the canvas, rather than a separate bordered widget. */
+.lesson-layout.focused .interactive-plane{border:0;background:transparent;border-radius:0;overflow:visible}
+.lesson-layout.focused .lesson-graph{display:block;width:100%;height:min(44vh,425px);cursor:crosshair;touch-action:none}
+.lesson-layout.focused .lesson-graph .axis{stroke:color-mix(in srgb,var(--app-muted) 60%,transparent)}
+.lesson-layout.focused .lesson-graph .curve{stroke-width:4.2;transition:all .08s linear}
+.lesson-layout.focused .lesson-graph .tangent{stroke-width:3;transition:all .08s linear}
+.lesson-layout.focused .lesson-graph .graph-point{transition:all .08s linear}
+.lesson-layout.focused .lesson-graph:focus{outline:2px solid var(--app-green);outline-offset:6px;border-radius:4px}
+.lesson-layout.focused .lesson-next .primary-button{border-radius:999px;padding:13px 21px;gap:19px}
+
+/* A concise circular mastery reading, aligned with the greeting. */
+.dashboard .mastery-card{width:168px;height:168px;flex:none;align-self:center;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:15px;border:1px solid var(--app-line);border-radius:50%;background:transparent;box-shadow:none}
+.dashboard .mastery-card span{font-size:7px;letter-spacing:.13em}
+.dashboard .mastery-card strong{font-size:44px;line-height:1;margin:7px 0 4px}
+.dashboard .mastery-card p{font-size:8px;margin:0;line-height:1.35;max-width:94px}
+.dashboard .mastery-card>i{display:none}
+@media(max-width:760px){.lesson-layout.focused .lesson-graph{height:280px}.dashboard .mastery-card{width:150px;height:150px;margin:28px auto 0;align-self:auto}.dashboard .mastery-card strong{font-size:40px}}

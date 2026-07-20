@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "session": {
+    "userId": "admin-maya",
+    "role": "admin",
+    "signedIn": true
+  },
+  "masterySkills": [
+    {
+      "name": "Functions & graphs",
+      "independent": 78,
+      "guided": 91,
+      "trend": "+4"
+    },
+    {
+      "name": "Differentiation",
+      "independent": 58,
+      "guided": 84,
+      "trend": "+7"
+    },
+    {
+      "name": "Integration",
+      "independent": 12,
+      "guided": 28,
+      "trend": "+2"
+    },
+    {
+      "name": "Probability",
+      "independent": 0,
+      "guided": 0,
+      "trend": "—"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "assignment-1",
+      "title": "Tangents and normals",
+      "tutor": "Ms Patel",
+      "due": "22 Jul",
+      "progress": 67,
+      "status": "active",
+      "items": 6
+    },
+    {
+      "id": "assignment-2",
+      "title": "Derivative rules review",
+      "tutor": "Ms Patel",
+      "due": "27 Jul",
+      "progress": 0,
+      "status": "upcoming",
+      "items": 8
+    },
+    {
+      "id": "assignment-3",
+      "title": "Function transformations",
+      "tutor": "Ms Patel",
+      "due": "15 Jul",
+      "progress": 100,
+      "status": "complete",
+      "items": 5
+    }
+  ],
+  "tutorAssignments": [
+    {
+      "id": "ta-1",
+      "title": "Tangents and normals",
+      "group": "Methods Tuesday",
+      "due": "22 Jul",
+      "completion": 62,
+      "recipients": 5
+    },
+    {
+      "id": "ta-2",
+      "title": "Functions diagnostic",
+      "group": "Methods Tuesday",
+      "due": "15 Jul",
+      "completion": 100,
+      "recipients": 5
+    }
+  ],
+  "practiceAttempts": [],
+  "lessonProgress": {
+    "tangents": {
+      "stage": 1,
+      "completed": false
+    }
+  },
+  "reviewQueue": [
+    {
+      "id": "review-1784520060160",
+      "kind": "Question",
+      "title": "Smoke published tangent",
+      "author": "admin-maya",
+      "status": "approved",
+      "updated": "Just now",
+      "draft": {
+        "difficulty": "Medium",
+        "title": "Smoke published tangent",
+        "prompt": "Find the tangent.",
+        "skill": "Tangent equations",
+        "answer": "y=x"
+      },
+      "publishedQuestionId": "q-1784520060191"
+    },
+    {
+      "id": "review-104",
+      "kind": "Lesson",
+      "title": "Stationary points and sign charts",
+      "author": "M. Nguyen",
+      "status": "educator-review",
+      "updated": "18 Jul"
+    },
+    {
+      "id": "review-105",
+      "kind": "Question set",
+      "title": "Chain rule · Hard variants",
+      "author": "A. Brooks",
+      "status": "math-review",
+      "updated": "19 Jul"
+    },
+    {
+      "id": "review-106",
+      "kind": "Interactive",
+      "title": "Normal distribution explorer",
+      "author": "J. Roy",
+      "status": "accessibility",
+      "updated": "19 Jul"
+    }
+  ],
+  "questionBank": [
+    {
+      "id": "q-1784520060191",
+      "code": "GEN-060191",
+      "title": "Smoke published tangent",
+      "skill": "Tangent equations",
+      "difficulty": "Medium",
+      "status": "published",
+      "variants": 1,
+      "sourceReviewId": "review-1784520060160"
+    },
+    {
+      "id": "q-201",
+      "code": "DIF-TAN-014",
+      "title": "Tangent to a cubic at x = 1",
+      "skill": "Tangents",
+      "difficulty": "Medium",
+      "status": "published",
+      "variants": 4
+    },
+    {
+      "id": "q-202",
+      "code": "DIF-OPT-008",
+      "title": "Open-top box optimisation",
+      "skill": "Optimisation",
+      "difficulty": "Hard",
+      "status": "review",
+      "variants": 3
+    },
+    {
+      "id": "q-203",
+      "code": "FUN-COM-019",
+      "title": "Composite domain reasoning",
+      "skill": "Composite functions",
+      "difficulty": "Very Hard",
+      "status": "draft",
+      "variants": 2
+    },
+    {
+      "id": "q-204",
+      "code": "PRO-NOR-003",
+      "title": "Interpreting normal parameters",
+      "skill": "Normal distributions",
+      "difficulty": "Easy",
+      "status": "published",
+      "variants": 5
+    }
+  ],
+  "questionDrafts": {},
+  "preferences": {
+    "digest": true,
+    "reducedMotion": false,
+    "tutorSharing": true
+  },
+  "groups": []
+}

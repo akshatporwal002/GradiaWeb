@@ -1,0 +1,25 @@
+{
+  "name": "aurelia-learning",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "api": "node server/index.mjs",
+    "start": "node server/index.mjs",
+    "test:api": "node scripts/smoke-api.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@radix-ui/react-navigation-menu": "^1.2.18",
+    "@vitejs/plugin-react": "latest",
+    "framer-motion": "latest",
+    "katex": "^0.18.1",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-katex": "^3.1.0",
+    "vite": "latest"
+  }
+}
